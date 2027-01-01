@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Logs
+*.log
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+automation/playwright-report/
+automation/test-results/
+
+**/playwright-report/**
+**/test-results/**
+
+/automation/playwright-report/
+/automation/test-results/
+
+# Unwanted root Vite starter files
+/eslint.config.js
+/index.html
+/package-lock.json
+/package.json
+/public/
+/src/
+/vite.config.js
