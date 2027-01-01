@@ -80,5 +80,18 @@ pipeline {
                 }
             }
         }
+
+        stage('Publish HTML Report') {
+            steps {
+                publishHTML(target: [
+                    reportName: 'ShopSphere Playwright Report',
+                    reportDir: 'automation/playwright-report',
+                    reportFiles: 'index.html',
+                    keepAll: true,
+                    alwaysLinkToLastBuild: true,
+                    allowMissing: false
+                ])
+            }
+        }
     }
 }
